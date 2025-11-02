@@ -1,0 +1,5 @@
+{
+  "name": "Visitor Registration Form",
+  "description": "A responsive visitor registration form that sends data to a Google Sheet, designed with a clean, modern aesthetic similar to Google Forms.",
+  "requestFramePermissions": []
+}
